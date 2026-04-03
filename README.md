@@ -2,6 +2,8 @@
 
 A clean, modern, and fully functional Finance Dashboard built with React, Vite, and Tailwind CSS. It focuses on clarity, correctness, and predictability, providing an execution-safe SaaS-like experience.
 
+### 🌐 **Live Demo:** [https://zorvynfrontend.netlify.app/](https://zorvynfrontend.netlify.app/)
+
 ## ✨ Features
 
 - **Dashboard Overview**: Dynamic summary cards (Balance, Income, Expenses) with skeleton loaders. Actionable charts (Line chart for trends, Pie chart for categories).
