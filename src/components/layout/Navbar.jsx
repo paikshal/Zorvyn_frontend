@@ -6,14 +6,10 @@ const Navbar = ({ onMenuClick }) => {
   const { role, setRole } = useStore();
   const [isDark, setIsDark] = useState(false);
 
-  // Initialize theme from HTML element or system preference
+  // Force light mode as default unless explicitly toggled
   useEffect(() => {
-    if (document.documentElement.classList.contains('dark')) {
-      setIsDark(true);
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-      setIsDark(true);
-      document.documentElement.classList.add('dark');
-    }
+    setIsDark(false);
+    document.documentElement.classList.remove('dark');
   }, []);
 
   const toggleTheme = () => {
